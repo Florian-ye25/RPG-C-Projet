@@ -16,7 +16,7 @@ typedef struct Salle{
 
 typedef struct {
     char *nom;
-    int pdv;
+    float pdv;
     int degats;
     struct Objet *sac_a_dos;
     struct Salle *position;
